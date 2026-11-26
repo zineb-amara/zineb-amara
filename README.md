@@ -70,5 +70,18 @@ I'm interested in collaborating with developers, designers, and technology enthu
 - 📧 Email: z-amara@ensticp.edu.dz
 
 ---
+## 🧰 Tech Stack
+
+### Programming & Development
+
+![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css,git,github)
+
+### Design
+
+![Design](https://skillicons.dev/icons?i=figma)
+
+### Systems & Tools
+
+![Tools](https://skillicons.dev/icons?i=linux,vscode)
 
 ⭐ *Always learning, always building, always improving.*
